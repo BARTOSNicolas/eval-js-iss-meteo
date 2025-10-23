@@ -12,7 +12,7 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 // Mettre l'icon de l'iss
 const issIcon = L.icon({
-    iconUrl: 'iss.png',
+    iconUrl: '/iss.png',
     iconSize:     [64, 64], // size of the icon
     iconAnchor:   [32, 32], // point of the icon which will correspond to marker's location
 });
@@ -40,7 +40,7 @@ function startUpdateISSLocation() {
 }
 // Mon Bonus perso
 const boomIcon = L.icon({
-    iconUrl: 'boom.png',
+    iconUrl: '/boom.png',
     zIndexOffset: -1,
     iconSize:     [128, 128], // size of the icon
     iconAnchor:   [64, 64], // point of the icon which will correspond to marker's location
