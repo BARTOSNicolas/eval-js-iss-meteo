@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+#map { height: 700px; }
+
+@keyframes boomGrow {
+    0% {
+        opacity: 0;
+        margin-left: -32px;
+        margin-top: -32px;
+        width: 64px;
+        height: 64px;
+
+        }
+    10% {
+        opacity: 1;
+        margin-left: -128px;
+        margin-top: -128px;
+        width: 256px;
+        height: 256px;
+    }
+    70% {
+        opacity: 1;
+        margin-left: -128px;
+        margin-top: -128px;
+        width: 256px;
+        height: 256px;
+    }
+    100% {
+        opacity: 0;
+        margin-left: -0px;
+        margin-top: -0px;
+        width: 0px;
+        height: 0px;
+    }
+}
+
+.boom-anim {
+    animation: boomGrow 3s ease-out forwards;
+    transform-origin: center;
+    z-index: 9999;
+}

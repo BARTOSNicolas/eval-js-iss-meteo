@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- librairie fontAwsome -->
+    <script src="https://kit.fontawesome.com/707f08755a.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styleMeteo.css">
+    <title>Eval Meteo</title>
+</head>
+<body>
+<div class="cardMeteo" data-aos="slide-up" data-aos-duration="1000">
+    <h1 class="cardMeteo__titre">Météo du Jour</h1>
+    <i class="fa-solid fa-cloud-sun"></i>
+    <div id="info" class="info flex flex-col items-center"></div>
+    <button id="btn">Charger</button>
+</div>
+
+<!-- Librairie du AOS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+<script src="meteo.js"></script>
+</body>
+</html>
